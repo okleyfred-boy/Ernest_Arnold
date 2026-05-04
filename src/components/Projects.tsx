@@ -5,25 +5,25 @@ const projects = [
   {
     title: 'E-Commerce Redesign',
     category: 'Full Stack Development',
-    image: 'https://picsum.photos/seed/project1/800/600',
+    image: '/projects/project1.jpg',
     tags: ['React', 'Stripe', 'Node'],
   },
   {
     title: 'Health & Wellness App',
     category: 'UI/UX Design',
-    image: 'https://picsum.photos/seed/project2/800/600',
+    image: '/projects/project2.jpg',
     tags: ['Figma', 'React Native'],
   },
   {
     title: 'Real Estate Platform',
     category: 'Web Application',
-    image: 'https://picsum.photos/seed/project3/800/600',
+    image: '/projects/project3.jpg',
     tags: ['Next.js', 'Firebase'],
   },
   {
     title: 'AI Visual Analytics',
     category: 'Dashboard Design',
-    image: 'https://picsum.photos/seed/project4/800/600',
+    image: '/projects/project4.jpg',
     tags: ['D3.js', 'Tailwind'],
   },
 ];

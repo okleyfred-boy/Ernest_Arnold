@@ -46,8 +46,8 @@ export default function About() {
           >
             <div className="relative w-full max-w-md aspect-square rounded-2xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-700">
               <img
-                src="https://picsum.photos/seed/developer-profile/800/800"
-                alt="Profile"
+                src="/profile.jpg"
+                alt="Fred Okley Tetteh"
                 className="w-full h-full object-cover"
                 referrerPolicy="no-referrer"
               />

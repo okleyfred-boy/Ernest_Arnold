@@ -67,7 +67,7 @@ export default function Hero() {
             className="absolute inset-0 bg-zinc-900 rounded-[4rem] border border-zinc-800 overflow-hidden shadow-3xl"
           >
             <img
-              src="https://picsum.photos/seed/folio-accent/1200/1600?grayscale"
+              src="/hero-accent.jpg"
               alt="Design Accent"
               className="w-full h-full object-cover opacity-60 mix-blend-overlay"
               referrerPolicy="no-referrer"
